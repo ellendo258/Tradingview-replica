@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Dashboard",
+  "description": "An interactive, high-fidelity real-time markets dashboard replicating the TradingView experience with live price feeds, multiple categories, and Gemini-powered technical analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

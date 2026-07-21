@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bullish-green: #089981;
+  --color-bearish-red: #F23645;
+  --color-surface-gray: #F0F3FA;
+  --color-border-subtle: #D1D4DC;
+  --color-text-muted: #6A6D78;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom fade-in and slide-in animations */
+@keyframes flash-green {
+  0%, 100% { background-color: transparent; }
+  30% { background-color: rgba(8, 153, 129, 0.15); }
+}
+
+@keyframes flash-red {
+  0%, 100% { background-color: transparent; }
+  30% { background-color: rgba(242, 54, 69, 0.15); }
+}
+
+.flash-up {
+  animation: flash-green 1.2s ease-out;
+}
+
+.flash-down {
+  animation: flash-red 1.2s ease-out;
+}
+
